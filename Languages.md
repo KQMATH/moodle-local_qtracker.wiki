@@ -1,14 +1,19 @@
 # Supported languages
 
-Question Tracker has been translated into the following languages:
+QTracker has been translated into the following languages:
 * English
 
-Details of who translated Question Tracker are given under [credits](Credits#translation-of-the-qtracker-project). If you need these languages please contact the developers for more details of the status of this work.
+Details of who translated QTracker are given under [credits](Credits#translation-of-the-qtracker-project). If you need these languages please contact the developers for more details of the status of this work.
 
-# How to translate Question Tracker
+# How to translate QTracker
 
-Question Tracker is part of Moodle. Hence, we have used the Moodle translation management system.  
+```diff
+@@ QTracker is waiting for approval to the Moodle plugins directory @@
+- Translation will only be available after this process is completed! -
+```
 
-Please check if Question Tracker has already been translated into your language. We are using [Moodle's AMOS system](http://docs.moodle.org/en/AMOS).
+QTracker is part of Moodle. Hence, we have used the Moodle translation management system.  
 
-It is convenient to translate the strings online. To translate Question Tracker into another language please use Moodle's AMOS system.  See [Moodle online documentation](https://docs.moodle.org/dev/AMOS_manual) for specific details.
+Please check if QTracker has already been translated into your language. We are using [Moodle's AMOS system](http://docs.moodle.org/en/AMOS).
+
+It is convenient to translate the strings online. To translate QTracker into another language please use Moodle's AMOS system.  See [Moodle online documentation](https://docs.moodle.org/dev/AMOS_manual) for specific details.
