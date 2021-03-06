@@ -11,7 +11,7 @@ Each question will have a row with the columns:
 Once the block is open you get a few more options:
 * At the top of the block there is a separate section "question-name #question-id". Clicking this will take you to the question editing page
 * A list of all the issues containing:
-** The username of the issue-creator -> Clicking this will take you to the users page
-** The date the issue was created
-** The title of the issue -> Clicking this will open the issue
-** The issue comment
+ * The username of the issue-creator -> Clicking this will take you to the users page
+ * The date the issue was created
+ * The title of the issue -> Clicking this will open the issue
+ * The issue comment
