@@ -7,3 +7,11 @@ Each question will have a row with the columns:
 * New -> Clicking this value will open a block containing all new issues tied to the question 
 * Open -> Clicking this value will open a block containing all open issues tied to the question
 * Closed -> Clicking this value will open a block containing all closed issues tied to the question
+
+Once the block is open you get a few more options:
+* At the top of the block there is a separate section "question-name #question-id". Clicking this will take you to the question editing page
+* A list of all the issues containing:
+** The username of the issue-creator -> Clicking this will take you to the users page
+** The date the issue was created
+** The title of the issue -> Clicking this will open the issue
+** The issue comment
