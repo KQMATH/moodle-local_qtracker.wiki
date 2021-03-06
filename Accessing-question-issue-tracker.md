@@ -1,6 +1,14 @@
 # Accessing question issue tracker
+
+## Accessing question issue tracker through the quiz interface
 When in the quiz the teacher interface will have a block on the right side of the screen called "Module" Question Tracker.
 When "View issues..." is clicked the Question Tracker interface will be opened.
+
+## Accessing question issue tracker through the course interface
+When in the course interface click the cog in the top-right of the screen, in the menu press more to go into the course administration page
+At the bottom of this page there should be a portion named "Question Tracker", where you can open the question tracker for the entire course
+
+
 Each question will have a row with the columns:
 * Question ID
 * Name -> Clicking this value will open a block containing all issues tied to the question
