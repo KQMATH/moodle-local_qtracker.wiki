@@ -9,7 +9,7 @@ The system administrator should then log in to moodle and click on the **Notific
 block.
 
 ### From git repo
-Instead of downloading the zip file, you can clone the git repo.  Such a working copy of the repo is easier to upgrade than the zip file.  The directory must be renamed and moved as above, and the administrator must log into moodle and click **Notifications** to have moodle upgrade the database.
+Instead of downloading the zip file, you can clone the git repo. Such a working copy of the repo is easier to upgrade than the zip file.  The directory must be renamed and moved as above, and the administrator must log into moodle and click **Notifications** to have moodle upgrade the database.
 
 #### Branches
 
@@ -20,8 +20,8 @@ Instead of downloading the zip file, you can clone the git repo.  Such a working
 Be sure to meet QTracker's [requirements](Requirements).
 
 # Uninstalling
-Delete the module from the **Local** plugin list in the admin section.
+Delete the module from the **local** plugin list in the admin section.
 
 # QTracker blocks
-Each block plugin defines its own installation instruction.
-See the currently available [QTracker blocks](https://github.com/KQMATH/moodle-local_qtracker#qtracker-blocks).
+The QTracker block plugin defines its own installation instruction.
+See the [QTracker block](https://github.com/KQMATH/moodle-block_qtracker).
