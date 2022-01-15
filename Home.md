@@ -2,12 +2,12 @@
 
 Question tracker local Moodle plugin, providing issue tracking capabilities for Moodle questions.
 
-* [Project README](https://github.com/KQMATH/moodle-local_qtracker#readme)
+* [Project README](c#readme)
 * [Credits](Credits)
 
 ## Where to start ##
 
-Welcome to the official user documentation for the [QTracker activity module](https://moodle.org/plugins/local_qtracker).
+Welcome to the official user documentation for the [QTracker local module](https://moodle.org/plugins/local_qtracker).
 
 * **Teachers**
   1. [Accessing question issue tracker](Accessing-question-issue-tracker)
