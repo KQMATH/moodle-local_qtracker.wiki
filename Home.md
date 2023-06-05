@@ -1,5 +1,12 @@
 # QTracker
 
+**Note**
+This wiki is no longer maintained.
+QTracker documentation has been moved to
+the [KQMath Wiki](https://kqmath.github.io/),
+see [https://kqmath.github.io/docs/qtracker/](https://kqmath.github.io/docs/qtracker/).
+
+
 Question tracker local Moodle plugin, providing issue tracking capabilities for Moodle questions.
 
 * [Project README](c#readme)
